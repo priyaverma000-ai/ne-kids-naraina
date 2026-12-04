@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>NE Kids Naraina Admissions</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="img/logo.png">
+<meta name="description" content="New Era Kids School, Naraina Vihar, New Delhi. Admissions open for Playgroup, Nursery, LKG and UKG. Book a school visit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&family=Kalam:wght@700&display=swap">
+<style>
+/* VOICE occasion: a cheerful admissions poster for parents of 2 to 6 year olds
+   IDEA the A5 flyer and brochure come alive: bunting, bright chips, photo cards like a classroom display board
+   PICTURE the real class group photo in a tilted, colour-ringed frame with grade stickers
+   COLOUR sky #eaf6ff ground, navy #1d2f6f ink, sun, leaf, berry, sky, tang, pink, violet from the flyer
+   TYPE Baloo 2 display + Nunito text, Kalam for handwritten notes
+   LAYOUT laptop: headline + CTAs left, photo right; phone: headline, photo, CTAs stacked */
+:root{color-scheme:light;--navy:#1d2f6f;--navy2:#13215a;--sky:#2f9be0;--leaf:#4fa62a;--sun:#ffb81c;--berry:#e8432f;--tang:#ff8a1f;--pink:#e64a8c;--violet:#7a4fd0;--bg:#fff;--soft:#eaf6ff;--cream:#fff8ea;--muted:#4a5784;--d:"Baloo 2",system-ui,sans-serif;--h:"Kalam",cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--navy);font:16px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip;margin:0}
+img{display:block}
+[hidden]{display:none!important}
+a{color:inherit}
+h1,h2,h3{font-family:var(--d);line-height:1.05;letter-spacing:-.01em;margin:0}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+.lead{font-size:17px;color:var(--muted);max-width:62ch;margin:12px 0 0}
+.note{font-family:var(--h);color:var(--berry);font-size:20px;display:block;margin-bottom:4px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:800 17px/1 var(--d);padding:15px 24px 13px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.b-sun{background:var(--sun);color:var(--navy);box-shadow:0 4px 0 #c98700}
+.b-navy{background:var(--navy);color:#fff;box-shadow:0 4px 0 var(--navy2)}
+.b-line{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff;z-index:31}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #dfe8f6;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.brand img{height:50px;width:auto}
+.nav{display:flex;gap:4px;margin-left:auto;font-weight:800;font-size:15px}
+.nav a{text-decoration:none;padding:8px 12px;border-radius:999px}
+.nav a:hover{background:var(--soft)}
+.top .btn{padding:11px 18px 9px;font-size:16px}
+@media(max-width:940px){.nav{display:none}.top .btn{margin-left:auto}}
+/* hero */
+.hero{background:radial-gradient(600px 400px at 85% 10%,#fff3cc,transparent 70%),linear-gradient(180deg,var(--soft),#f7fbff 60%,var(--cream));position:relative;overflow:hidden;padding-top:clamp(30px,4vw,56px)}
+.bunt{position:absolute;top:0;left:0;width:100%;height:46px;pointer-events:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center;position:relative}
+.adm{display:inline-flex;align-items:center;gap:10px;background:var(--berry);color:#fff;font:800 16px/1 var(--d);padding:10px 16px 8px;border-radius:12px;transform:rotate(-2deg);box-shadow:0 4px 0 #a92716}
+.adm i{width:10px;height:10px;border-radius:50%;background:var(--sun);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{transform:scale(1.6);opacity:.5}}
+.hero h1{font-size:clamp(44px,6.4vw,80px);font-weight:800;margin:18px 0 6px;line-height:.98}
+.hero h1 .s{color:var(--sky)}.hero h1 .f{color:var(--leaf)}
+.hero h1 small{display:block;font-size:.36em;margin-bottom:8px;color:var(--berry);letter-spacing:.04em}
+.hero .lead{font-size:18px;color:#34407a}
+.grades{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;padding:0;list-style:none}
+.grades li{color:#fff;font-weight:800;border-radius:14px;padding:8px 14px;line-height:1.15;font-size:15px}
+.grades b{display:block;font:800 20px/1 var(--d)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.photo{position:relative;padding:14px}
+.photo .ring{position:absolute;inset:0;border-radius:34px;background:conic-gradient(var(--sun),var(--tang),var(--berry),var(--pink),var(--violet),var(--sky),var(--leaf),var(--sun));transform:rotate(2.5deg)}
+.photo img.main{position:relative;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:26px;border:6px solid #fff}
+.stk{position:absolute;background:#fff;border-radius:16px;padding:10px 14px;font-weight:800;box-shadow:0 6px 18px rgba(29,47,111,.18);display:flex;align-items:center;gap:10px;line-height:1.15;font-size:14px}
+.stk b{font:800 30px/1 var(--d);color:var(--berry)}
+.stk.a{left:-14px;bottom:-18px;transform:rotate(-4deg)}
+.stk.b{right:-8px;top:-16px;transform:rotate(4deg);font-family:var(--h);font-size:19px;color:var(--leaf)}
+.blob{position:absolute;border-radius:50%;opacity:.9}
+/* feature strip */
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(40px,5vw,64px)}
+.feat{background:#fff;border-radius:20px;padding:16px;display:flex;gap:12px;align-items:flex-start;border:2px solid #e3ecfa}
+.feat .ib{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;flex:none}
+.feat .ib .ic{width:24px;height:24px}
+.feat b{display:block;font:800 18px/1.15 var(--d)}
+.feat small{color:var(--muted);font-size:14px;line-height:1.35;display:block;margin-top:3px}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.about p{margin:14px 0 0;color:#2f3b6e}
+.seven{display:flex;align-items:center;gap:14px;margin-top:22px}
+.seven b{font:800 84px/.8 var(--d);color:var(--sun);-webkit-text-stroke:2px #c98700}
+.vals{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.vals span{color:#fff;font-weight:800;padding:6px 14px;border-radius:999px;font-size:15px}
+.collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:22px;aspect-ratio:4/3;border:5px solid #fff;box-shadow:0 6px 0 var(--c,#ffe08a)}
+.collage img:nth-child(1){transform:rotate(-2deg)}.collage img:nth-child(2){transform:rotate(2deg);--c:#bfe3ff}.collage img:nth-child(3){transform:rotate(1.5deg);--c:#cdeeb8}.collage img:nth-child(4){transform:rotate(-1.5deg);--c:#ffc9dc}
+/* programmes */
+.prog{background:var(--navy);color:#fff}
+.prog .lead{color:#c9d3f5}
+.ptabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 18px}
+.ptabs button{font:800 18px/1 var(--d);padding:14px 20px 12px;border-radius:16px;border:0;cursor:pointer;background:rgba(255,255,255,.1);color:#fff;text-align:left}
+.ptabs button small{display:block;font:700 13px/1.2 "Nunito",sans-serif;opacity:.8;margin-top:3px}
+.ptabs button[aria-selected=true]{background:var(--c);color:var(--navy)}
+.ppanel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);background:#fff;color:var(--navy);border-radius:28px;padding:clamp(14px,2vw,22px);align-items:center}
+.ppanel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.ppanel h3{font-size:clamp(30px,3.4vw,42px)}
+.ppanel .age{font:800 16px var(--d);color:#fff;display:inline-block;padding:4px 12px;border-radius:10px;margin-bottom:8px}
+.ppanel p{color:#34407a;margin:10px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:var(--soft);font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px}
+.found{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:22px}
+.found div{background:rgba(255,255,255,.08);border-radius:16px;padding:14px;font-weight:700;font-size:14px;line-height:1.3}
+.found b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;font:800 18px var(--d);color:var(--navy);margin-bottom:8px}
+/* leaders */
+.leaders{background:var(--cream)}
+.lgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px}
+.leader{background:#fff;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);border:2px solid #f3e4c4}
+.leader img{width:100%;height:100%;object-fit:cover;min-height:300px}
+.leader .tx{padding:22px}
+.leader .role{display:inline-block;color:#fff;font:800 14px var(--d);padding:4px 12px;border-radius:999px}
+.leader h3{font-size:30px;margin:10px 0 0}
+.leader q{display:block;margin-top:10px;color:#34407a;font-size:15.5px;quotes:"\201C" "\201D"}
+.vm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.vm div{border-radius:22px;padding:20px 22px;color:#fff}
+.vm h3{font-size:24px;margin-bottom:6px}
+.vm p{margin:0}
+/* activities */
+.agrid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:14px;margin-top:28px}
+.agrid button{position:relative;border:0;padding:0;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.agrid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.agrid button:hover img{transform:scale(1.06)}
+.agrid span{position:absolute;left:10px;bottom:10px;color:#fff;font:800 15px/1 var(--d);padding:7px 12px 5px;border-radius:999px}
+.agrid .big{grid-column:span 2;grid-row:span 2}
+.agrid .tall{grid-row:span 2}
+.clubs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:30px}
+.club{text-align:center;font:800 17px var(--d);background:var(--soft);border-radius:20px;padding:16px 8px 12px}
+.club .ib{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;margin:0 auto 8px}
+.club .ic{width:26px;height:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{border:2px solid currentColor;border-radius:999px;padding:5px 14px;font-weight:800;font-size:15px;background:#fff}
+/* testimonials */
+.voices{background:linear-gradient(180deg,#f2f9ff,#fff)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:26px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.qc{scroll-snap-align:start;flex:0 0 min(380px,86%);background:#fff;border-radius:24px;padding:22px;border:2px solid #dfeaf8;display:flex;flex-direction:column;gap:12px}
+.qc p{margin:0;font-size:16.5px;color:#2f3b6e}
+.qc p::before{content:"\201C";display:block;font:800 54px/.6 var(--d);color:var(--c);margin-top:14px}
+.qc cite{font-style:normal;font-weight:800;margin-top:auto}
+.rnav{display:flex;gap:10px;justify-content:flex-end}
+.rnav button{width:46px;height:46px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);font:800 22px/1 var(--d);cursor:pointer}
+/* faq */
+.fgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+details{border-bottom:2px solid #e3ecfa;padding:4px 0}
+summary{cursor:pointer;font:800 19px/1.3 var(--d);padding:14px 30px 12px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:26px;color:var(--sky)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 14px;color:#34407a}
+/* enquiry */
+.enq{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.egrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start;position:relative}
+.enq .note{color:var(--sun)}
+.enq .lead{color:#c9d3f5}
+.cards{display:grid;gap:12px;margin-top:24px}
+.cc{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.08);border-radius:18px;padding:14px 16px}
+.cc .ic{width:24px;height:24px;color:var(--sun);margin-top:2px}
+.cc small{display:block;color:#aebbe6;font-weight:700;font-size:13px}
+.cc a,.cc span{font-weight:800;text-decoration:none;font-size:17px;overflow-wrap:anywhere}
+.cc a:hover{text-decoration:underline}
+.lead2{display:flex;gap:14px;margin-top:18px;flex-wrap:wrap}
+.lead2 div{display:flex;gap:10px;align-items:center;background:#fff;color:var(--navy);border-radius:999px;padding:5px 16px 5px 5px;line-height:1.2}
+.lead2 img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.lead2 small{display:block;color:var(--muted);font-size:13px}
+form{background:#fff;color:var(--navy);border-radius:28px;padding:clamp(18px,3vw,30px);box-shadow:0 8px 0 var(--sun)}
+form h3{font-size:30px}
+form .sub{color:var(--muted);margin:4px 0 14px;font-size:15px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:block;font-weight:800;font-size:14px;margin-top:12px}
+input,select,textarea{display:block;width:100%;margin-top:5px;font:600 16px "Nunito",sans-serif;color:var(--navy);padding:12px 14px;border:2px solid #cfdcf2;border-radius:14px;background:#fff}
+textarea{min-height:84px;resize:vertical}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pick label{margin:0}
+.pick input{position:absolute;opacity:0;width:1px;height:1px}
+.pick span{display:inline-block;padding:9px 14px;border-radius:12px;border:2px solid #cfdcf2;font-weight:800;cursor:pointer}
+.pick input:checked+span{background:var(--c);border-color:var(--c);color:#fff}
+.pick input:focus-visible+span{outline:3px solid var(--sun)}
+.err{color:var(--berry);font-weight:700;font-size:14px;min-height:20px;margin-top:8px}
+.fbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.done{background:#effae8;border:2px solid var(--leaf);border-radius:18px;padding:16px;margin-top:14px}
+.done b{font:800 20px var(--d);color:#2f7a12}
+.done p{margin:6px 0 0;font-size:15px}
+.done a{font-weight:800;color:var(--sky)}
+.qr{display:flex;gap:14px;align-items:center;margin-top:18px}
+.qr img{width:96px;height:96px;border-radius:12px;background:#fff;padding:5px}
+.foot{background:var(--navy2);color:#c9d3f5;font-size:14px;padding-block:22px calc(22px + env(safe-area-inset-bottom,0px))}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.foot a{color:#fff;font-weight:800}
+/* sticky mobile bar */
+.mbar{display:none}
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(10,18,48,.92);z-index:50;display:grid;place-items:center;padding:20px}
+.lb img{max-width:min(92vw,1000px);max-height:80vh;border-radius:16px}
+.lb p{color:#fff;font:800 20px var(--d);margin:12px 0 0;text-align:center}
+.lb button{position:absolute;background:#fff;border:0;border-radius:50%;width:48px;height:48px;font:800 24px/1 var(--d);color:var(--navy);cursor:pointer}
+.lbx{top:calc(16px + env(safe-area-inset-top,0px));right:16px}.lbp{left:12px;top:50%}.lbn{right:12px;top:50%}
+@media(max-width:1000px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.found{grid-template-columns:repeat(3,minmax(0,1fr))}.clubs{grid-template-columns:repeat(3,minmax(0,1fr))}.lgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.hgrid,.about,.ppanel,.fgrid,.egrid{grid-template-columns:minmax(0,1fr)}.agrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}.agrid .big{grid-column:span 2}.hgrid .photo{order:2}.hgrid .ctas{order:3}}
+@media(max-width:600px){.vm,.row2{grid-template-columns:minmax(0,1fr)}.grades{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.feats{grid-template-columns:minmax(0,1fr)}.leader{grid-template-columns:minmax(0,1fr)}.leader img{min-height:0;aspect-ratio:4/3;object-position:50% 20%}.found{grid-template-columns:repeat(2,minmax(0,1fr))}.clubs{grid-template-columns:repeat(2,minmax(0,1fr))}.stk.a{left:0}.stk.b{right:0}
+.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:8px;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #dfe8f6}
+.mbar a{flex:1;justify-content:center;padding:13px 10px 11px;font-size:16px}
+.foot{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.adm i{animation:none}.btn,.agrid img{transition:none}}
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol>
+  <symbol id="i-gym" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M3 9l9 2 9-2M12 11v4l-4 6M12 15l4 6"/></symbol>
+  <symbol id="i-yoga" viewBox="0 0 24 24"><path d="M12 20c-4 0-8-2-9-6 3 0 7 2 9 6zM12 20c4 0 8-2 9-6-3 0-7 2-9 6zM12 20c-2.5-3-2.5-9 0-14 2.5 5 2.5 11 0 14z"/></symbol>
+  <symbol id="i-skate" viewBox="0 0 24 24"><path d="M5 3h6v8h5a4 4 0 0 1 4 4v2H5zM3 21h18"/></symbol>
+  <symbol id="i-tkd" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="5" rx="1"/><path d="M11 14l-3 7M13 14l3 7"/></symbol>
+  <symbol id="i-mask" viewBox="0 0 24 24"><path d="M3 3h10v6a5 5 0 0 1-10 0zM11 11h10v5a5 5 0 0 1-10 0z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="New Era Kids home"><img src="img/logo.png" alt="New Era Kids, where kids blossom" width="88" height="50"></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#classes">Classes</a><a href="#leaders">Our Team</a><a href="#activities">Activities</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn b-sun" href="#enquire">Enquire now</a>
+  </div>
+</header>
+
+<main>
+<section class="hero band" id="home">
+  <svg class="bunt" viewBox="0 0 1200 46" preserveAspectRatio="none" aria-hidden="true" id="bunt"></svg>
+  <div class="wrap hgrid">
+    <div>
+      <span class="adm"><i></i>Admissions open</span>
+      <h1><small>New Era Kids School, Naraina Vihar</small>Your child's <span class="s">bright</span> <span class="f">future</span> begins here</h1>
+      <p class="lead">A happy pre-primary school in Shindi Colony where children learn through play, grow in confidence and shine on stage. Small classes, caring teachers and 7+ years of nurturing young minds.</p>
+      <ul class="grades" aria-label="Classes and ages">
+        <li style="background:var(--sky)"><b>Playgroup</b>2+ years</li>
+        <li style="background:var(--leaf)"><b>Nursery</b>3+ years</li>
+        <li style="background:var(--tang)"><b>LKG</b>4+ years</li>
+        <li style="background:var(--berry)"><b>UKG</b>5+ years</li>
+      </ul>
+      <div class="ctas">
+        <a class="btn b-sun" href="#enquire"><svg class="ic"><use href="#i-cal"/></svg>Book a school visit</a>
+        <a class="btn b-line" href="tel:+919667968851"><svg class="ic"><use href="#i-phone"/></svg>+91 96679 68851</a>
+      </div>
+    </div>
+    <div class="photo">
+      <div class="ring"></div>
+      <img class="main" src="img/group.webp" alt="A class of New Era Kids children in uniform with their teacher" width="1600" height="1067">
+      <div class="stk a"><b>7+</b>years of<br>nurturing</div>
+      <div class="stk b">...where kids blossom</div>
+    </div>
+  </div>
+  <div class="wrap feats" id="feats"></div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <span class="note">About New Era Kids</span>
+      <h2 class="h2">Nurturing young minds, building bright futures</h2>
+      <p>For the past 7 years, New Era Kids has been nurturing young minds with love, care and purpose. The early years are the foundation of a child's lifelong learning, so learning here goes beyond books and classrooms.</p>
+      <p>We build strong foundations in literacy and numeracy while encouraging curiosity, creativity and independent thinking. Art, music, dance, celebrations and sports help every child discover their talents, and we work daily on confidence, communication, good manners and social skills.</p>
+      <div class="seven"><b>7+</b><span><strong>years</strong> of learning, growing,<br>creating and celebrating childhood</span></div>
+      <div class="vals"><span style="background:var(--berry)">Curiosity</span><span style="background:var(--tang)">Kindness</span><span style="background:var(--leaf)">Creativity</span><span style="background:var(--sky)">Confidence</span><span style="background:var(--violet)">Respect</span></div>
+    </div>
+    <div class="collage">
+      <img src="img/b-teachers.webp" alt="Teachers at New Era Kids" loading="lazy">
+      <img src="img/building.webp" alt="The school building in Shindi Colony, Naraina Vihar" loading="lazy">
+      <img src="img/b-play.webp" alt="Children learning through play" loading="lazy">
+      <img src="img/group2.webp" alt="Children with their class teacher" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band prog" id="classes">
+  <div class="wrap">
+    <span class="note" style="color:var(--sun)">Classes &amp; programmes</span>
+    <h2 class="h2">Four happy steps to big school</h2>
+    <p class="lead">Tap a class to see what your child will do there.</p>
+    <div class="ptabs" role="tablist" aria-label="Classes" id="ptabs"></div>
+    <div class="ppanel" role="tabpanel" id="ppanel" aria-live="polite">
+      <img id="p-img" src="img/b-play.webp" alt="">
+      <div><span class="age" id="p-age"></span><h3 id="p-h"></h3><p id="p-p"></p><div class="tags" id="p-tags"></div></div>
+    </div>
+    <div class="found">
+      <div><b style="background:var(--sun)">Aa</b>English language &amp; literacy</div>
+      <div><b style="background:#8fd16b">12</b>Maths &amp; number skills</div>
+      <div><b style="background:#8ccaf5">अ</b>Hindi language</div>
+      <div><b style="background:#ffb877">GK</b>Environment &amp; general knowledge</div>
+      <div><b style="background:#ff9c8f">?</b>Logical thinking &amp; problem solving</div>
+      <div><b style="background:#fff">✎</b>Pre-writing &amp; writing skills</div>
+    </div>
+  </div>
+</section>
+
+<section class="band leaders" id="leaders">
+  <div class="wrap">
+    <span class="note">Our leadership</span>
+    <h2 class="h2">Guided with care and vision</h2>
+    <div class="lgrid">
+      <article class="leader">
+        <img src="img/rohit.webp" alt="Mr. Rohit Chopra, Director" loading="lazy" style="object-position:50% 30%">
+        <div class="tx"><span class="role" style="background:var(--sky)">Director</span><h3>Mr. Rohit Chopra</h3>
+        <q>Each child is unique, with different abilities and varied learning needs. We strive to create an environment where each student is given the attention necessary to achieve their success. Our aim is to nurture young minds into passionate, committed, competent, sensitive and value-based individuals.</q></div>
+      </article>
+      <article class="leader">
+        <img src="img/anjali.webp" alt="Mrs. Anjali, Headmistress" loading="lazy" style="object-position:50% 22%">
+        <div class="tx"><span class="role" style="background:var(--leaf)">Headmistress</span><h3>Mrs. Anjali</h3>
+        <q>We are committed to providing every child with a caring and inspiring learning environment. Through dedicated teaching, creative activities and meaningful guidance, we help children develop confidence, curiosity, discipline and strong values, and make every child's learning journey happy and successful.</q></div>
+      </article>
+    </div>
+    <div class="vm">
+      <div style="background:var(--violet)"><h3>Our vision</h3><p>A future-ready learning community where every child develops knowledge, confidence, creativity and life skills to grow into responsible, successful and caring individuals.</p></div>
+      <div style="background:var(--tang)"><h3>Our mission</h3><p>To nurture curious, confident and compassionate children through joyful learning, strong values, creativity and a safe environment that inspires every child.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="activities">
+  <div class="wrap">
+    <span class="note">Learning beyond the classroom</span>
+    <h2 class="h2">Little stars, big moments</h2>
+    <p class="lead">Art, music, dance, sports, festivals and stage time help every child discover their talents. Tap a photo to see it larger.</p>
+    <div class="agrid" id="agrid"></div>
+    <div class="clubs" id="clubs"></div>
+    <div class="chips" aria-label="Camps, events and celebrations">
+      <span style="color:var(--tang)">Summer Fun Camp</span><span style="color:var(--sky)">Academic Camp</span><span style="color:var(--leaf)">Hariyali Teej</span><span style="color:var(--violet)">Janmashtami</span><span style="color:var(--pink)">Garba Raas</span><span style="color:var(--tang)">Diwali</span><span style="color:var(--berry)">Halloween</span><span style="color:var(--sky)">Winter Disco</span><span style="color:var(--leaf)">Robotics</span><span style="color:var(--violet)">Annual Day</span><span style="color:var(--pink)">Sports Day</span><span style="color:var(--berry)">Parents' Day</span>
+    </div>
+  </div>
+</section>
+
+<section class="band voices" id="voices">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between">
+      <div><span class="note">What parents say</span><h2 class="h2">Words from our NE Kids families</h2></div>
+      <div class="rnav"><button id="r-prev" aria-label="Previous">‹</button><button id="r-next" aria-label="Next">›</button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Parent messages"></div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="background:var(--cream)">
+  <div class="wrap fgrid">
+    <div>
+      <span class="note">FAQ</span>
+      <h2 class="h2">Questions parents ask us</h2>
+      <p class="lead">Still wondering about something? Call us or send an enquiry and we will be happy to help.</p>
+      <p style="margin-top:20px"><a class="btn b-navy" href="#enquire">Ask us a question</a></p>
+    </div>
+    <div>
+      <details open><summary>Which classes are open for admission?</summary><p>Playgroup (2+ years), Nursery (3+ years), LKG (4+ years) and UKG (5+ years). Please contact the school to confirm the exact age criteria for the session.</p></details>
+      <details><summary>What are the school timings?</summary><p>Office hours are Monday to Friday, 7:45 AM to 3:00 PM, and Saturday, 9:00 AM to 2:00 PM. Class timings vary by class, so please check with the school office.</p></details>
+      <details><summary>What is the admission process?</summary><p>Book a visit, meet our team and see the school, then fill in the registration form with the required details and documents to complete enrolment.</p></details>
+      <details><summary>What activities are offered?</summary><p>Art and craft, music, dance, storytelling, outdoor play, experiments and activity clubs including Gymnastics, Yoga, Dance, Skating, Taekwondo and Theatre, plus camps and festival celebrations.</p></details>
+      <details><summary>Is transport available?</summary><p>Transport may be available depending on routes. Please contact the school to know the options for your area.</p></details>
+      <details><summary>How do you keep children safe?</summary><p>A clean, child-friendly campus with attentive teachers and supervised activities all day.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band enq" id="contact">
+  <div class="wrap egrid">
+    <div>
+      <span class="note">Let's begin your child's learning journey</span>
+      <h2 class="h2">Book a school visit</h2>
+      <p class="lead">Have questions about admissions, classes or activities? Come and see us, meet our team and let your child explore.</p>
+      <div class="lead2">
+        <div><img src="img/rohit.webp" alt=""><span><b>Mr. Rohit Chopra</b><small>Director</small></span></div>
+        <div><img src="img/anjali.webp" alt=""><span><b>Mrs. Anjali</b><small>Headmistress</small></span></div>
+      </div>
+      <div class="cards">
+        <div class="cc"><svg class="ic"><use href="#i-phone"/></svg><div><small>Phone</small><a href="tel:+919667968851">+91 96679 68851</a><br><a href="tel:+919217477757">+91 92174 77757</a></div></div>
+        <div class="cc"><svg class="ic"><use href="#i-mail"/></svg><div><small>Email</small><a href="mailto:nekidsnarainavihar@gmail.com">nekidsnarainavihar@gmail.com</a></div></div>
+        <div class="cc"><svg class="ic"><use href="#i-pin"/></svg><div><small>Address</small><span>A-32, Ground Floor, Shindi Colony, Naraina Vihar, New Delhi 110028</span><br><a href="https://www.google.com/maps/search/?api=1&amp;query=A-32+Shindi+Colony+Naraina+Vihar+New+Delhi+110028" target="_blank" rel="noopener" style="color:var(--sun);font-size:15px">Open in Google Maps ↗</a></div></div>
+        <div class="cc"><svg class="ic"><use href="#i-clock"/></svg><div><small>Office hours</small><span>Mon to Fri 7:45 AM to 3:00 PM<br>Sat 9:00 AM to 2:00 PM</span></div></div>
+      </div>
+      <div class="qr"><img src="img/igqr.png" alt="Instagram QR code for @newerakidsschool" loading="lazy"><div><b>Follow us on Instagram</b><br>@newerakidsschool<br><a href="https://nekids.org" target="_blank" rel="noopener" style="color:var(--sun);font-weight:800">www.nekids.org</a></div></div>
+    </div>
+    <form id="enquire" novalidate>
+      <h3>Admission enquiry</h3>
+      <p class="sub">Fill this in and send it to us on WhatsApp or email. We will call you back to fix a visit.</p>
+      <div class="row2">
+        <label for="f-parent">Parent's name<input id="f-parent" autocomplete="name" required></label>
+        <label for="f-phone">Phone number<input id="f-phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="98xxxxxxxx"></label>
+      </div>
+      <div class="row2">
+        <label for="f-child">Child's name<input id="f-child"></label>
+        <label for="f-dob">Child's date of birth<input id="f-dob" type="date"></label>
+      </div>
+      <label id="cls-l">Class<div class="pick" role="radiogroup" aria-labelledby="cls-l" id="f-class"></div></label>
+      <label for="f-msg">Message (optional)<textarea id="f-msg" placeholder="Preferred visit day, questions about transport, activities…"></textarea></label>
+      <div class="err" id="f-err" role="alert"></div>
+      <div class="fbtns">
+        <button class="btn b-sun" type="submit" data-via="wa"><svg class="ic"><use href="#i-chat"/></svg>Send on WhatsApp</button>
+        <button class="btn b-line" type="submit" data-via="mail"><svg class="ic"><use href="#i-mail"/></svg>Send by email</button>
+      </div>
+      <div class="done" id="f-done" hidden></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot band">
+  <div class="wrap"><span>© 2026 New Era Kids School, Naraina Vihar · a New Era family school</span><span><a href="https://nekids.org" target="_blank" rel="noopener">nekids.org</a> · <a href="#home">Back to top ↑</a></span></div>
+</footer>
+
+<div class="mbar"><a class="btn b-line" href="tel:+919667968851"><svg class="ic"><use href="#i-phone"/></svg>Call</a><a class="btn b-sun" href="#enquire"><svg class="ic"><use href="#i-cal"/></svg>Book a visit</a></div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div><img id="lb-img" src="" alt=""><p id="lb-cap"></p></div>
+  <button class="lbx" id="lb-x" aria-label="Close">✕</button><button class="lbp" id="lb-p" aria-label="Previous photo">‹</button><button class="lbn" id="lb-n" aria-label="Next photo">›</button>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const C=['#e8432f','#ffb81c','#4fa62a','#2f9be0','#e64a8c','#ff8a1f','#7a4fd0'];
+
+/* bunting */
+let fl='';for(let x=10,i=0;x<1200;x+=34,i++){const y=6+Math.sin(x/190)*7+((x%600)/600)*6;fl+=`<path d="M${x} ${y} l24 2 -12 24z" fill="${C[i%7]}"/>`}
+$('bunt').innerHTML='<path d="M0 6 Q300 22 600 10 T1200 8" fill="none" stroke="#9aa6c8" stroke-width="1.5"/>'+fl;
+
+/* features */
+const F=[['i-play','var(--sky)','Learning Through Play','Games, stories and hands-on fun'],['i-heart','var(--berry)','Caring Teachers','Trained, warm and attentive'],['i-users','var(--leaf)','Small Classes','Individual attention for every child'],['i-shield','var(--violet)','Safe & Secure Campus','Clean and supervised all day'],['i-star','var(--tang)','Stage Confidence','Annual Day and Parents\' Day'],['i-gym','var(--pink)','Activity Clubs','Gymnastics, Yoga, Skating, Taekwondo'],['i-sun','#e0a000','Festivals & Camps','Summer Camp, Diwali and Garba'],['i-leaf','#2c8a57','Manners & Life Skills','Every child is valued']];
+$('feats').innerHTML=F.map(([i,c,b,s])=>`<div class="feat"><div class="ib" style="background:${c}"><svg class="ic"><use href="#${i}"/></svg></div><div><b>${b}</b><small>${s}</small></div></div>`).join('');
+
+/* classes */
+const P=[
+ {h:'Playgroup',age:'2+ years',c:'#8ccaf5',bg:'var(--sky)',img:'b-play',p:'A gentle, joyful first step into school life. Children settle in through play, rhymes, stories, music and movement, while caring teachers help them feel at home, share with friends and grow in independence.',t:['Play & rhymes','Music & movement','Settling in','Sharing & friends']},
+ {h:'Nursery',age:'3+ years',c:'#8fd16b',bg:'var(--leaf)',img:'b-dancers',p:'Play-based learning, art and craft, music and games build communication, creativity, motor skills and confidence, with first letters, numbers and colours taught the fun way.',t:['Art & craft','Motor skills','Communication','First letters & numbers']},
+ {h:'LKG',age:'4+ years',c:'#ffb877',bg:'var(--tang)',img:'b-classroom',p:'Phonics, early reading, number sense and pre-writing grow through hands-on activities, while stage time, circle time and group play build confidence and good habits.',t:['Phonics','Number sense','Pre-writing','Stage confidence']},
+ {h:'UKG',age:'5+ years',c:'#ff9c8f',bg:'var(--berry)',img:'b-singer',p:'Getting ready for primary school. Children develop reading, writing, numeracy, problem solving and creative skills, building the independence and confidence for a smooth move to big school.',t:['Reading & writing','Numeracy','Problem solving','Ready for primary']}
+];
+const pt=$('ptabs');
+pt.innerHTML=P.map((d,i)=>`<button role="tab" id="pt${i}" aria-controls="ppanel" aria-selected="${i===0}" style="--c:${d.c}" data-i="${i}">${d.h}<small>${d.age}</small></button>`).join('');
+function showP(i){const d=P[i];pt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.i==i));$('p-h').textContent=d.h;$('p-age').textContent=d.age;$('p-age').style.background=d.bg;$('p-p').textContent=d.p;$('p-img').src='img/'+d.img+'.webp';$('p-img').alt=d.h+' children at New Era Kids';$('p-tags').innerHTML=d.t.map(x=>`<span>${x}</span>`).join('')}
+pt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showP(+b.dataset.i)});
+pt.addEventListener('keydown',e=>{const n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!n)return;const cur=+document.activeElement.dataset.i;const j=(cur+n+P.length)%P.length;showP(j);$('pt'+j).focus()});
+showP(0);
+
+/* activities gallery */
+const A=[['a034','Annual Day Celebration','var(--berry)','big','50% 40%'],['a036','Gymnastics','var(--sky)','','50% 35%'],['a037','Garba & Festivals','var(--pink)','tall','50% 62%'],['a025','Yoga & Fitness','var(--leaf)','','50% 60%'],['a038','Taekwondo','var(--tang)','tall','50% 52%'],['a019','Monsoon Special','var(--violet)','','50% 80%'],['a039','Parents\' Day','var(--tang)','','50% 55%'],['a027','Little Performers','var(--violet)','','50% 30%'],['a015','Dance','var(--berry)','','50% 45%'],['b-sportsday','Sports Day','var(--sky)','','50% 50%'],['b-costumes','Stage Time','var(--pink)','','50% 30%']];
+$('agrid').innerHTML=A.map(([f,l,c,k,o],i)=>`<button class="${k}" data-i="${i}" aria-label="Open photo: ${l}"><img src="img/${f}.webp" alt="${l} at New Era Kids" loading="lazy" style="object-position:${o}"><span style="background:${c}">${l}</span></button>`).join('');
+const K=[['i-gym','var(--sky)','Gymnastics'],['i-yoga','var(--leaf)','Yoga'],['i-music','var(--pink)','Dance'],['i-skate','var(--tang)','Skating'],['i-tkd','var(--berry)','Taekwondo'],['i-mask','var(--violet)','Theatre']];
+$('clubs').innerHTML=K.map(([i,c,n])=>`<div class="club"><div class="ib" style="background:${c}"><svg class="ic"><use href="#${i}"/></svg></div>${n}</div>`).join('');
+const lb=$('lb');let cur=0,last=null;
+function openLb(i){cur=(i+A.length)%A.length;$('lb-img').src='img/'+A[cur][0]+'.webp';$('lb-img').alt=A[cur][1];$('lb-cap').textContent=A[cur][1];lb.hidden=false;$('lb-x').focus()}
+function closeLb(){lb.hidden=true;last&&last.focus()}
+$('agrid').addEventListener('click',e=>{const b=e.target.closest('button');if(b){last=b;openLb(+b.dataset.i)}});
+$('lb-x').onclick=closeLb;$('lb-p').onclick=()=>openLb(cur-1);$('lb-n').onclick=()=>openLb(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')openLb(cur-1);if(e.key==='ArrowRight')openLb(cur+1)});
+
+/* testimonials */
+const Q=[["NE Kids Naraina Vihar is one of the best preparatory schools. The teachers are supportive and take very good care of kids.","Google review"],["NE Kids is the best preparatory school in West Delhi. Its fun-filled learning environment encourages children to excel in studies and extracurricular activities.","Ritu Sethi, Google review"],["It was a wonderful experience to see my child so confident. NE Kids has built this confidence in him over these 3 years.","Paarush Sehgal's parents"],["Felt so proud seeing Aahaan speaking so confidently on stage. A wonderful experience seeing little ones doing wonders on stage with their innocence and charm.","Aahaan Seth's mother"],["What I especially liked was seeing the teachers being such wonderful role models for the children.","Vamika Abrol's parents"],["To see my daughter perform for the first time on a big stage with so much confidence was truly special. Thank you to all the teachers.","Kridhani Kalra's parents"],["The performances were outstanding, and the tiny humans showed great talent, confidence and enthusiasm.","Gurjot Singh's parents"]];
+const rail=$('rail');
+rail.innerHTML=Q.map(([t,w],i)=>`<figure class="qc" style="--c:${C[i%7]};margin:0"><p>${t}</p><cite>${w}</cite></figure>`).join('');
+const step=d=>{const c=rail.querySelector('.qc');rail.scrollBy({left:d*(c.offsetWidth+16),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+$('r-prev').onclick=()=>step(-1);$('r-next').onclick=()=>step(1);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* enquiry form */
+const G=[['Playgroup','var(--sky)'],['Nursery','var(--leaf)'],['LKG','var(--tang)'],['UKG','var(--berry)'],['Not sure','var(--violet)']];
+$('f-class').innerHTML=G.map(([g,c],i)=>`<label style="--c:${c}"><input type="radio" name="cls" value="${g}" id="f-cls${i}"><span>${g}</span></label>`).join('');
+const form=$('enquire');let via='wa';
+form.querySelectorAll('button[type=submit]').forEach(b=>b.addEventListener('click',()=>via=b.dataset.via));
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const name=v('f-parent'),phone=v('f-phone').replace(/[^\d+]/g,'');
+  const cls=(form.querySelector('input[name=cls]:checked')||{}).value||'';
+  const err=[];if(!name)err.push("parent's name");if(phone.replace(/\D/g,'').length<10)err.push('a 10-digit phone number');
+  $('f-err').textContent=err.length?'Please add '+err.join(' and ')+'.':'';
+  if(err.length){$(!name?'f-parent':'f-phone').focus();return}
+  const lines=['Admission enquiry for New Era Kids, Naraina Vihar','Parent: '+name,'Phone: '+phone];
+  if(v('f-child'))lines.push('Child: '+v('f-child'));
+  if(v('f-dob'))lines.push('Date of birth: '+v('f-dob'));
+  if(cls)lines.push('Class: '+cls);
+  if(v('f-msg'))lines.push('Message: '+v('f-msg'));
+  const text=lines.join('\n');
+  const wa='https://wa.me/919667968851?text='+encodeURIComponent(text);
+  const ml='mailto:nekidsnarainavihar@gmail.com?subject='+encodeURIComponent('Admission enquiry'+(cls?' – '+cls:''))+'&body='+encodeURIComponent(text);
+  const d=$('f-done');
+  d.innerHTML=via==='wa'
+    ?'<b>Your message is ready</b><p>If WhatsApp did not open, <a target="_blank" rel="noopener" id="f-link">tap here to open it</a>, then press send. Or call <b>+91 96679 68851</b>.</p>'
+    :'<b>Your email is ready</b><p>If your email app did not open, <a id="f-link">tap here</a>, or write to <b>nekidsnarainavihar@gmail.com</b> and call <b>+91 92174 77757</b>.</p>';
+  d.querySelector('#f-link').href=via==='wa'?wa:ml;
+  d.hidden=false;
+  const a=document.createElement('a');a.href=via==='wa'?wa:ml;if(via==='wa'){a.target='_blank';a.rel='noopener'}document.body.appendChild(a);a.click();a.remove();
+});
+}
+</script>
+
+</body>
+</html>
